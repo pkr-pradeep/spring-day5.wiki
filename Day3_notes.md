@@ -1,0 +1,19 @@
+- Simple JDBC
+- DAO design pattern
+- Externalize queries as class constants
+- JDBC Transaction management(commit(), rollback())
+- How to create Connection Factory
+- Optimized mechanism to close all JDBC resources
+- How to use procedure to perform
+- DML (INSERT, UPDATE, DELETE) & DQL
+- This demo covers performance optimization in JDBC using following:
+- Oracle CURSOR in JDBC
+- Batch Update
+- Batch Delete
+- TreeSet
+- Comparator
+- What is use of DatabaseMetaData interface
+- What is use of ResultSetMetaData interface
+- How to check specific tables under specific schema
+- How to check columns and primary keys of specific table of specific schema
+- Accessinc Composite Primary key details of of specific table of specific schema
