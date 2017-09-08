@@ -1,4 +1,4 @@
-Type of Wiring	<proeprty>	<constructor-arg>	autowire (attribute of bean tag)	<bean>
+Type of Wiring|<proeprty>|<constructor-arg>|autowire (attribute of bean tag)|<bean>
 
 Explicit Wiring	YES	YES	YES	YES
 
